@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: https://author-p133911-e1313554.adobeaemcloud.com/bin/franklin.delivery/hsuhani-adobe/workshop-eds/main
+    url: https://author-p96753-e1523920.adobeaemcloud.com/bin/franklin.delivery/hsuhani-adobe/workshop-eds/main
     type: "markup"
     suffix: ".html"
